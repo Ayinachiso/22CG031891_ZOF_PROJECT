@@ -1,4 +1,4 @@
 Name: Nweze Ayinachiso
 Matric Number: 22CG031891
-Live URL: 
-GitHub Repository: 
+Live URL: https://two2cg031891-zof-project.onrender.com
+GitHub Repository: https://github.com/Ayinachiso/22CG031891_ZOF_PROJECT.git
